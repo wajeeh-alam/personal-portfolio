@@ -40,6 +40,7 @@ function App() {
   return (
     <main className="portfolio-shell">
       <div aria-label="Wajeeh" className="portfolio-name">WAJEEH</div>
+      <a className="life-story-link" href="/life-story/">☁️ Life Story</a>
       <SectionContent section={sections[activeIndex]} />
       <Scene
         activeIndex={activeIndex}
