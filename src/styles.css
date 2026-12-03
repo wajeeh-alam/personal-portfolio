@@ -570,3 +570,24 @@ button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
   .dragon-ball-stars { transform: scale(.85); }
   .character-art { width: 44vw; }
 }
+
+.life-story-link {
+  animation: name-reveal 1.05s cubic-bezier(.2, .72, .2, 1) 1.4s both;
+  background: rgba(227, 251, 255, .28);
+  border: 1px solid rgba(236, 253, 255, .65);
+  border-radius: 999px;
+  box-shadow: 0 .55rem 1.3rem rgba(4, 87, 111, .1);
+  color: #063e5f;
+  font-size: .8rem;
+  font-weight: 850;
+  right: clamp(1rem, 2.5vw, 2.5rem);
+  padding: .38rem .8rem;
+  position: absolute;
+  text-decoration: none;
+  top: clamp(1rem, 2vw, 1.75rem);
+  white-space: nowrap;
+  transition: background .18s ease, transform .18s ease;
+  z-index: 6;
+}
+
+.life-story-link:hover { background: rgba(248, 254, 255, .6); transform: translateY(-2px); }
