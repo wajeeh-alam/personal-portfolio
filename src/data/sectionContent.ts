@@ -32,17 +32,17 @@ export const sectionContent = {
     items: [
       {
         name: 'Oro',
-        detail: 'AI fashion stylist (2k+ downloads)',
+        detail: 'AI fashion stylist (4k+ downloads)',
         url: 'https://www.buildingoro.ca/',
         description: 'Personalized outfit discovery and styling with AI.',
-        technologies: 'Python · Typescript · React Native · NodeJS · PostgreSQL · Supabase',
+        technologies: 'Python · FastAPI · TypeScript · React Native · Node.js · PostgreSQL · Supabase',
       },
       {
         name: 'ClipRank',
         detail: 'scaling to 1M+ insta followers',
         url: 'https://github.com/wajeeh-alam/cliprank/',
-        description: 'Long-form video -> viral, AI-scored clips for my social (@wajeehalam._), boosted views to 350k/monthly.',
-        technologies: 'Ruby on Rails · Python · PostgreSQL · Whisper · OpenCV · Docker',
+        description: 'Ranks video clips by learning my taste from A/B swipes: 72% accuracy on unseen clips, 150k to 350k monthly views.',
+        technologies: 'Python · FastAPI · Scikit-learn · Whisper · CLIP · FFmpeg · SQLite',
       },
       {
         name: 'VeloCity',
@@ -58,20 +58,28 @@ export const sectionContent = {
         description: 'Modular LLM harness built by patching Codex in Rust; custom mods cut agent costs 25% and input tokens 29% on SWE-bench Verified.',
         technologies: 'Rust · TypeScript · Tokio · Serde · Python',
       },
+      {
+        name: 'Goose',
+        detail: 'team build for HackAI Toronto',
+        url: 'https://github.com/wajeeh-alam/goose/',
+        description: 'Social research agents that find the right people through your friends, pass along your message, and bring back real replies.',
+        technologies: 'TypeScript · Next.js · React · Supabase · PostgreSQL · Claude API',
+      },
     ],
   },
   skills: {
     title: 'My toolkit.',
     groups: [
-      ['Languages', 'TypeScript · JavaScript · HTML/CSS · Python · Rust · Lua · C++'],
-      ['Frameworks & data', 'React · React Native · Node.js · Express · SQL/PostgreSQL · Redis · MongoDB · Firebase'],
-      ['Workflow', 'Git · GitHub · CI/CD pipelines'],
+      ['Languages', 'TypeScript · JavaScript · HTML/CSS · Python · Rust · Swift · Ruby · Lua · C++'],
+      ['Frameworks & data', 'React · React Native · Node.js · Express · FastAPI · PyTorch · SwiftUI · SQL/PostgreSQL · Redis · MongoDB · Firebase'],
+      ['Cloud & workflow', 'AWS · Terraform · Docker · Git · GitHub Actions · CI/CD pipelines'],
     ],
   },
   contact: {
     title: 'Let’s make something memorable.',
     links: [
       ['LinkedIn', 'linkedin.com/in/wajeeh-alam', 'https://www.linkedin.com/in/wajeeh-alam'],
+      ['GitHub', 'github.com/wajeeh-alam', 'https://github.com/wajeeh-alam'],
       ['Phone', '+1 (647) 285-7970', 'tel:+16472857970'],
       ['Email', 'wajeeh.alam@uwaterloo.ca', 'mailto:wajeeh.alam@uwaterloo.ca'],
       ['Instagram', '@wajeehalam._', 'https://www.instagram.com/wajeehalam._/'],

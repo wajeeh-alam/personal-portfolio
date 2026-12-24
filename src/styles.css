@@ -507,6 +507,12 @@ button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
   .scene-counter { bottom: 2%; }
 }
 
+@media (min-width: 1051px) and (max-height: 860px) {
+  .project-list { gap: .4rem; margin-top: .75rem; max-height: calc(100dvh - 14rem); overflow-y: auto; padding-top: 2px; }
+  .project-list article { padding: .45rem .75rem; }
+  .project-list p { line-height: 1.3; margin: .2rem 0; }
+}
+
 @media (max-width: 1050px) {
   .portfolio-shell { display: flex; flex-direction: column; gap: 1rem; height: auto; overflow-x: hidden; overflow-y: visible; padding: 1.4rem 1rem 2.5rem; }
   .section-content { align-self: stretch; max-width: 38rem; padding: 4.75rem 0 0; transform: none; }

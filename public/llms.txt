@@ -14,16 +14,17 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 
 ## Projects
 
-- [Oro](https://www.buildingoro.ca/): AI fashion stylist for personalized outfit discovery and styling, 2,000+ downloads. Python, TypeScript, React Native, Node.js, PostgreSQL, Supabase.
-- [ClipRank](https://github.com/wajeeh-alam/cliprank/): Turns long-form video into ranked, AI-scored viral clips; grew social reach to 350,000 monthly views. Ruby on Rails, Python, PostgreSQL, Whisper, OpenCV, Docker.
+- [Oro](https://www.buildingoro.ca/): AI fashion stylist for personalized outfit discovery and styling, 4,000+ downloads. Python, FastAPI, TypeScript, React Native, Node.js, PostgreSQL, Supabase.
+- [ClipRank](https://github.com/wajeeh-alam/cliprank/): Cuts long-form video into clips and ranks them with a preference model trained on pairwise A/B swipes; 72% accuracy on unseen clips, and grew social reach from 150,000 to 350,000 monthly views. Python, FastAPI, scikit-learn, Whisper, CLIP, FFmpeg, SQLite.
 - [VeloCity](https://github.com/wajeeh-alam/VeloCity/): ML-ranked Toronto cycling corridor planner; random forest trained on 754 GIS observations improved prediction by 39%. Python, scikit-learn, React, TypeScript.
 - [OhMyDiff](https://www.ohmydiff.me): A moddable Codex runtime. Modular LLM harness built by patching Codex in Rust with Tokio async mod dispatch and a TypeScript mod API. Custom mods (observation masking, syntax checks, verify-before-stop) cut agent costs 25% and input tokens 29% across 43 SWE-bench Verified tasks with no drop in pass rate. Rust, TypeScript, Tokio, Serde, Python.
+- [Goose](https://github.com/wajeeh-alam/goose/): Social research agents that find the right people through a user's friends, pass along their message, and bring back replies. Team project built for HackAI Toronto. TypeScript, Next.js, React, Supabase, PostgreSQL, Claude API.
 
 ## Experience
 
 - Software Engineer, Oro: July 2026 to present
-- Coding Instructor, University of Toronto: June 2025 to August 2026
 - Full Stack Developer, SproutHacks: December 2024 to March 2025
+- Coding Instructor, University of Toronto: June 2025 to August 2026
 - Machine Learning Intern, STEMAway: June to September 2024
 
 ## Impact
@@ -35,9 +36,9 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 
 ## Skills
 
-- Languages: TypeScript, JavaScript, HTML/CSS, Python, Rust, Lua, C++
-- Frameworks and data: React, React Native, Node.js, Express, SQL/PostgreSQL, Redis, MongoDB, Firebase
-- Workflow: Git, GitHub, CI/CD pipelines
+- Languages: TypeScript, JavaScript, HTML/CSS, Python, Rust, Swift, Ruby, Lua, C++
+- Frameworks and data: React, React Native, Node.js, Express, FastAPI, PyTorch, SwiftUI, SQL/PostgreSQL, Redis, MongoDB, Firebase
+- Cloud and workflow: AWS, Terraform, Docker, Git, GitHub Actions, CI/CD pipelines
 
 ## Awards and scholarships
 
