@@ -60,10 +60,10 @@ export const sectionContent = {
       },
       {
         name: 'Goose',
-        detail: 'team build for HackAI Toronto',
+        detail: 'HackAI award winner 🏆',
         url: 'https://github.com/wajeeh-alam/goose/',
-        description: 'Social research agents that find the right people through your friends, pass along your message, and bring back real replies.',
-        technologies: 'TypeScript · Next.js · React · Supabase · PostgreSQL · Claude API',
+        description: 'Social discovery platform where 3 parallel AI research agents match you with relevant second-degree connections.',
+        technologies: 'TypeScript · Next.js · PostgreSQL · Supabase · Zod',
       },
     ],
   },
@@ -71,8 +71,8 @@ export const sectionContent = {
     title: 'My toolkit.',
     groups: [
       ['Languages', 'TypeScript · JavaScript · HTML/CSS · Python · Rust · Swift · Ruby · Lua · C++'],
-      ['Frameworks & data', 'React · React Native · Node.js · Express · FastAPI · PyTorch · SwiftUI · SQL/PostgreSQL · Redis · MongoDB · Firebase'],
-      ['Cloud & workflow', 'AWS · Terraform · Docker · Git · GitHub Actions · CI/CD pipelines'],
+      ['Frameworks & data', 'React · React Native · Node.js · Express · FastAPI · PyTorch · SwiftUI · SpriteKit · SQL/PostgreSQL · Redis · MongoDB · Firebase'],
+      ['Cloud & workflow', 'AWS · Terraform · Docker · Git · GitHub Actions · CI/CD pipelines · Xcode'],
     ],
   },
   contact: {
@@ -88,6 +88,7 @@ export const sectionContent = {
   awardsInterests: {
     title: 'Beyond the build.',
     awards: [
+      'Award winner · HackAI Toronto',
       'Top 4 / 60 · GenZCanHack',
       'Queen’s Chancellor Scholarship · $48K+',
       'John & Karen Wetmore Scholarship · UWaterloo',
