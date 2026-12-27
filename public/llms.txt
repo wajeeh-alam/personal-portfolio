@@ -18,7 +18,7 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 - [ClipRank](https://github.com/wajeeh-alam/cliprank/): Cuts long-form video into clips and ranks them with a preference model trained on pairwise A/B swipes; 72% accuracy on unseen clips, and grew social reach from 150,000 to 350,000 monthly views. Python, FastAPI, scikit-learn, Whisper, CLIP, FFmpeg, SQLite.
 - [VeloCity](https://github.com/wajeeh-alam/VeloCity/): ML-ranked Toronto cycling corridor planner; random forest trained on 754 GIS observations improved prediction by 39%. Python, scikit-learn, React, TypeScript.
 - [OhMyDiff](https://www.ohmydiff.me): A moddable Codex runtime. Modular LLM harness built by patching Codex in Rust with Tokio async mod dispatch and a TypeScript mod API. Custom mods (observation masking, syntax checks, verify-before-stop) cut agent costs 25% and input tokens 29% across 43 SWE-bench Verified tasks with no drop in pass rate. Rust, TypeScript, Tokio, Serde, Python.
-- [Goose](https://github.com/wajeeh-alam/goose/): Social research agents that find the right people through a user's friends, pass along their message, and bring back replies. Team project built for HackAI Toronto. TypeScript, Next.js, React, Supabase, PostgreSQL, Claude API.
+- [Goose](https://github.com/wajeeh-alam/goose/): Social discovery platform that matches users with relevant second-degree connections, using a parallel AI research orchestrator that coordinates 3 bounded agents with evidence-weighted ranking and deterministic fallbacks. Award-winning team project at HackAI Toronto. TypeScript, Next.js, PostgreSQL, Supabase, Zod.
 
 ## Experience
 
@@ -37,11 +37,12 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 ## Skills
 
 - Languages: TypeScript, JavaScript, HTML/CSS, Python, Rust, Swift, Ruby, Lua, C++
-- Frameworks and data: React, React Native, Node.js, Express, FastAPI, PyTorch, SwiftUI, SQL/PostgreSQL, Redis, MongoDB, Firebase
-- Cloud and workflow: AWS, Terraform, Docker, Git, GitHub Actions, CI/CD pipelines
+- Frameworks and data: React, React Native, Node.js, Express, FastAPI, PyTorch, SwiftUI, SpriteKit, SQL/PostgreSQL, Redis, MongoDB, Firebase
+- Cloud and workflow: AWS, Terraform, Docker, Git, GitHub Actions, CI/CD pipelines, Xcode
 
 ## Awards and scholarships
 
+- Award winner, HackAI Toronto (Goose)
 - Top 4 of 60 teams, GenZCanHack
 - Queen's University Chancellor's Scholarship ($48,000+)
 - John and Karen Wetmore Scholarship, University of Waterloo
