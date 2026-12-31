@@ -13,6 +13,8 @@ on conflict (slug) do nothing;
 
 alter table public.page_likes enable row level security;
 
+grant select on public.page_likes to anon, authenticated;
+
 drop policy if exists "Anyone can read portfolio likes" on public.page_likes;
 create policy "Anyone can read portfolio likes"
   on public.page_likes for select
