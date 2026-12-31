@@ -275,6 +275,8 @@ footer { bottom: 12px; color: #fff; font-size: 12px; font-weight: 500; line-heig
 @media (max-width: 599px) { .ball-label { font-size: 12px; } }
 @media (min-width: 600px) and (max-width: 899px) and (orientation: portrait) { .intro { font-size: 22px; } }
 @media (max-width: 760px) and (max-height: 499px) { .panel-about .like-radar { display: none; } }
+/* with the count beside it, the short word keeps both buttons on one line */
+@media (max-width: 480px), (max-width: 760px) and (max-height: 499px) { [data-counted=true] .like-rest { display: none; } }
 @media (max-width: 345px) { .actions .btn { font-size: 14px; gap: 6px; padding-inline: 9px; } }
 @media (max-width: 389px) { .btn { font-size: 15px; gap: 8px; padding-inline: 12px; } .intro { font-size: 17px; } .say { padding: 16px 20px 18px; } }
 /* no hover on touch, so the ring at Contact shows its names as well */

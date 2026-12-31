@@ -57,12 +57,12 @@ export function LikeButton() {
 
   return (
     <span className="like">
-      <button aria-label={likes === null ? 'Like my portfolio' : `Like my portfolio. ${likes} likes so far.`} className="btn btn-quiet" onClick={like} type="button">
+      <button aria-label={likes === null ? 'Like my portfolio' : `Like my portfolio. ${likes} likes so far.`} className="btn btn-quiet" data-counted={likes !== null} onClick={like} type="button">
         <span className="like-radar">
           <img alt="" src={radar} />
           {pings > 0 && <i key={pings} />}
         </span>
-        Like my portfolio
+        <span>Like<span className="like-rest"> my portfolio</span></span>
         {likes !== null && <strong className="like-count" key={likes}>{likes}</strong>}
       </button>
       {error && <span className="like-error" role="alert">{error}</span>}
