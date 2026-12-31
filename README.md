@@ -1,39 +1,36 @@
-# DBZ Portfolio
+# wajeeh.dev
 
-An interactive Dragon Ball–inspired portfolio built with React, TypeScript, Vite, WebGL, and custom artwork.
+My portfolio, but it's Dragon Ball Z. Scroll and Goku flies from morning to night, picking up a Dragon Ball for each section. Click him to power up.
 
-## Features
+**Live:** [wajeeh.dev](https://wajeeh.dev)
 
-- One flight from morning to night: the scroll flies Goku through every section
-- Seven Dragon Balls as the menu, circling him on the first and last screen
-- A pixel cloud sky drawn in WebGL and lit by the sun
-- Click Goku to power him up
-- Works on phones, with a keyboard and with reduced motion
+React, TypeScript and Vite. The sky, clouds and aura are WebGL shaders, no animation libraries.
 
-## Run locally
+## Run it
+
+Needs Node 24.
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Likes service
+## Where things are
 
-The portfolio's radar likes use Supabase. Apply `supabase/migrations/20261008_portfolio_likes.sql` to the linked project, then add these values to `.env.local` and restart Vite:
+- `src/data/` has all the text: jobs, projects, stats, links
+- `src/looks/Flight.tsx` handles the scroll and where Goku goes
+- `src/stage/` draws the sky, Goku and the balls
+- `assets/` has the artwork, fonts, logos and resume
+
+## Likes
+
+The like counter runs on Supabase. The site works without it, you just can't like anything.
+
+To set it up, run `supabase/migrations/20261008_portfolio_likes.sql` in your project and add this to `.env.local`:
 
 ```bash
 VITE_SUPABASE_URL=https://your-project-ref.supabase.co
-VITE_SUPABASE_ANON_KEY=your-publishable-or-anon-key
+VITE_SUPABASE_ANON_KEY=your-anon-key
 ```
 
-`VITE_SUPABASE_PUBLISHABLE_KEY` is also supported for newer Supabase projects. Do not put a service-role key in a Vite environment file.
-
-## Available scripts
-
-```bash
-npm run build
-npm run lint
-npm run typecheck
-```
-
-Artwork used by the site is stored in `assets/`.
+Use the anon key, not the service role key. Vite puts it in the browser.
