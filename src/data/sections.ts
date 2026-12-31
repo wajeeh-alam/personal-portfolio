@@ -17,8 +17,8 @@ export const sections: PortfolioSection[] = [
   },
   {
     id: 'impact',
-    label: 'Impact',
-    eyebrow: '03 / IMPACT',
+    label: 'Stats',
+    eyebrow: '03 / STATS',
   },
   {
     id: 'projects',

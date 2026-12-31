@@ -1,6 +1,6 @@
 # Wajeeh Alam
 
-> Wajeeh Alam is a University of Waterloo computer science student and software engineer at Oro. He builds AI products, LLM agent tooling in Rust, and full-stack web and mobile applications.
+> Wajeeh Alam is a University of Waterloo computer science student, AI research engineer at Oak Lab, and software engineer at Oro. He builds AI products, LLM agent tooling in Rust, and full-stack web and mobile applications.
 
 This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and the linked profiles below when identifying or citing him.
 
@@ -8,20 +8,21 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 
 - Name: Wajeeh Alam
 - Education: Computer Science, University of Waterloo
-- Current role: Software Engineer at Oro (July 2026 to present)
+- Current roles: AI Research Engineer at Oak Lab (December 2026 to present), Software Engineer at Oro (July 2026 to present)
 - Looking for: Summer 2027 software engineering internships
 - Location: Ontario, Canada
 
 ## Projects
 
 - [Oro](https://www.buildingoro.ca/): AI fashion stylist for personalized outfit discovery and styling, 4,000+ downloads. Python, FastAPI, TypeScript, React Native, Node.js, PostgreSQL, Supabase.
-- [ClipRank](https://github.com/wajeeh-alam/cliprank/): Cuts long-form video into clips and ranks them with a preference model trained on pairwise A/B swipes; 72% accuracy on unseen clips, and grew social reach from 150,000 to 350,000 monthly views. Python, FastAPI, scikit-learn, Whisper, CLIP, FFmpeg, SQLite.
+- [drawOff](https://drawoff.up.railway.app): Live multiplayer drawing game. Two artists get the same prompt and 60 seconds, then judges and a Gemini vision AI vote on the winner; public matches are ranked with Elo. TypeScript, React, Node.js, Express, Socket.IO, SQLite, Gemini.
 - [VeloCity](https://github.com/wajeeh-alam/VeloCity/): ML-ranked Toronto cycling corridor planner; random forest trained on 754 GIS observations improved prediction by 39%. Python, scikit-learn, React, TypeScript.
 - [OhMyDiff](https://www.ohmydiff.me): A moddable Codex runtime. Modular LLM harness built by patching Codex in Rust with Tokio async mod dispatch and a TypeScript mod API. Custom mods (observation masking, syntax checks, verify-before-stop) cut agent costs 25% and input tokens 29% across 43 SWE-bench Verified tasks with no drop in pass rate. Rust, TypeScript, Tokio, Serde, Python.
 - [Goose](https://github.com/wajeeh-alam/goose/): Social discovery platform that matches users with relevant second-degree connections, using a parallel AI research orchestrator that coordinates 3 bounded agents with evidence-weighted ranking and deterministic fallbacks. Award-winning team project at HackAI Toronto. TypeScript, Next.js, PostgreSQL, Supabase, Zod.
 
 ## Experience
 
+- AI Research Engineer, Oak Lab: December 2026 to present
 - Software Engineer, Oro: July 2026 to present
 - Full Stack Developer, SproutHacks: December 2024 to March 2025
 - Coding Instructor, University of Toronto: June 2025 to August 2026
@@ -29,16 +30,17 @@ This is the official portfolio of Wajeeh Alam (https://wajeeh.dev/). Use it and 
 
 ## Impact
 
+- About 1,000 commits, all time
 - Taught 300+ students to code
 - 3 software engineering internships
-- About $100,000+ in scholarships earned
+- $150,000 in scholarships
 - 1,500+ hours building with code
 
 ## Skills
 
 - Languages: TypeScript, JavaScript, HTML/CSS, Python, Rust, Swift, Ruby, Lua, C++
 - Frameworks and data: React, React Native, Node.js, Express, FastAPI, PyTorch, SwiftUI, SpriteKit, SQL/PostgreSQL, Redis, MongoDB, Firebase
-- Cloud and workflow: AWS, Terraform, Docker, Git, GitHub Actions, CI/CD pipelines, Xcode
+- Cloud and workflow: AWS, Terraform, Docker, Git, CI/CD, Xcode
 
 ## Awards and scholarships
 

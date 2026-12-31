@@ -1,13 +1,14 @@
 # DBZ Portfolio
 
-An interactive Dragon Ball–inspired portfolio built with React, TypeScript, Vite, Framer Motion, and custom artwork.
+An interactive Dragon Ball–inspired portfolio built with React, TypeScript, Vite, WebGL, and custom artwork.
 
 ## Features
 
-- Seven-ball navigation between portfolio sections
-- Responsive illustrated scene with Goku and the Flying Nimbus
-- Animated Nimbus entrance and accessible controls
-- Custom Dragon Ball star constellations
+- One flight from morning to night: the scroll flies Goku through every section
+- Seven Dragon Balls as the menu, circling him on the first and last screen
+- A pixel cloud sky drawn in WebGL and lit by the sun
+- Click Goku to power him up
+- Works on phones, with a keyboard and with reduced motion
 
 ## Run locally
 
