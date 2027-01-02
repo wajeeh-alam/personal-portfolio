@@ -7,6 +7,7 @@ function App() {
     <>
       <Sky />
       <Flight />
+      <a className="life-story-link" href="/life-story/">☁️ Life Story</a>
       <Analytics />
     </>
   )

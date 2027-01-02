@@ -10,10 +10,12 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "typecheck": "tsc -b --pretty false"
+    "typecheck": "tsc -b --pretty false",
+    "send-update": "node scripts/send-life-story-update.mjs"
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",
+    "framer-motion": "^12.43.0",
     "react": "^19.1.1",
     "react-dom": "^19.1.1"
   },

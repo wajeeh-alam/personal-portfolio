@@ -291,3 +291,13 @@ footer { bottom: 12px; color: #fff; font-size: 12px; font-weight: 500; line-heig
 @media (prefers-reduced-motion: reduce) {
   *, ::before, ::after { animation: none !important; transition-duration: .01ms !important; }
 }
+
+/* ---------- link to the Life Story page ---------- */
+/* Top right. On wide screens the balls ring around him on the first and last sections, so the corner is free;
+   otherwise (and always on phones) they dock as a row across the top, so the link sits just under that row. */
+.life-story-link { --below-dock: 142px; animation: open-in .6s 1.1s var(--out) backwards; background: var(--navy); clip-path: var(--notch); color: #fff; font-size: 15px; font-weight: 700; padding: 10px 16px 11px; position: fixed; right: var(--margin); text-decoration: none; top: var(--below-dock); transition: background .2s, top .5s var(--out), transform .3s var(--out); white-space: nowrap; z-index: 10; }
+.life-story-link:hover { background: #0b4a72; transform: translateY(-2px); }
+body:has(.look:is([data-home=true], [data-end=true])) .life-story-link { top: 34px; }
+@media (max-height: 759px) { .life-story-link { --below-dock: 128px; } }
+@media (max-width: 999px) { .life-story-link { --below-dock: 104px; } }
+@media (max-width: 599px), (max-width: 899px) and (orientation: portrait) { .life-story-link { --below-dock: 96px; font-size: 14px; padding: 8px 12px 9px; right: 16px; } body:has(.look:is([data-home=true], [data-end=true])) .life-story-link { top: var(--below-dock); } }
