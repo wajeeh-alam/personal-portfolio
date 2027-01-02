@@ -44,8 +44,7 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 
 .cloud-intro-title strong {
   color: #f39c1f;
-  font-size: clamp(2.6rem, 8vw, 6.5rem);
-  font-weight: 950;
+  font-size: clamp(3.4rem, 11vw, 9rem);
   letter-spacing: .02em;
   line-height: .9;
   text-shadow:
@@ -78,6 +77,16 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 }
 
 /* ---------- Page ---------- */
+
+/* Base styles this page used to share with the old portfolio stylesheet. */
+.life-story h1 { color: #063e5f; font-family: var(--display); font-size: clamp(2rem, 3.8vw, 4.25rem); font-weight: 400; letter-spacing: 0; line-height: .9; margin: 0; text-wrap: balance; }
+.life-story h2, .life-story h3, .cloud-intro-title strong, .life-home { font-family: var(--display); font-weight: 400; }
+.life-story .section-eyebrow { color: rgba(4, 69, 94, .76); font-size: .78rem; font-weight: 700; letter-spacing: .12em; margin: 0 0 1.1rem; }
+.life-story .goku-art { display: block; image-rendering: pixelated; width: 53%; }
+.life-story .nimbus-art { display: block; image-rendering: pixelated; margin-top: -25%; width: 100%; }
+.life-story .character-bob { align-items: center; animation: life-bob 4.2s ease-in-out infinite; display: flex; flex-direction: column; width: 100%; }
+@keyframes life-bob { 50% { transform: translateY(-.75rem); } }
+
 
 .life-story {
   background:
@@ -116,8 +125,8 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 
 .life-home {
   color: #beefff;
-  font-size: clamp(1.5rem, 2.4vw, 2.4rem);
-  font-weight: 950;
+  font-size: clamp(2rem, 3.2vw, 3rem);
+  font-weight: 400;
   letter-spacing: .08em;
   line-height: 1;
   text-decoration: none;
@@ -151,7 +160,7 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
   z-index: 2;
 }
 
-.life-hero h1 { color: #ffffff; font-size: clamp(2.6rem, 6vw, 5.4rem); text-shadow: 0 6px 24px rgba(1, 60, 90, .25); }
+.life-hero h1 { color: #ffffff; font-size: clamp(3.4rem, 8vw, 7rem); text-shadow: 0 6px 24px rgba(1, 60, 90, .25); }
 .life-hero .section-eyebrow { color: rgba(234, 252, 255, .92); }
 .life-description { color: rgba(4, 56, 82, .86); font-size: clamp(1rem, 1.3vw, 1.15rem); font-weight: 600; line-height: 1.55; margin: 1.1rem 0 1.75rem; max-width: 34rem; }
 .life-hero .life-description { color: rgba(240, 253, 255, .95); }
@@ -342,12 +351,12 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 .saga-meta { align-items: center; display: flex; gap: .6rem; justify-content: space-between; margin: 0 0 .35rem; }
 .saga-meta span { color: #e0761a; font-size: .68rem; font-weight: 900; letter-spacing: .14em; }
 .saga-meta time { background: #063e5f; border-radius: 999px; color: #eafcff; font-size: .68rem; font-weight: 800; letter-spacing: .06em; padding: .2rem .55rem; }
-.saga-card h2 { font-size: clamp(1.5rem, 2.4vw, 2rem); font-weight: 900; letter-spacing: -.04em; line-height: 1.05; margin: 0; }
+.saga-card h2 { font-size: clamp(2rem, 3vw, 2.6rem); line-height: .9; margin: 0; }
 .saga-summary { color: rgba(4, 56, 82, .7); font-weight: 650; margin: .3rem 0 0; }
 
 .saga-moments { border-top: 2px dashed #cdeffa; display: grid; gap: 1rem; list-style: none; margin: 1rem 0 0; padding: 1rem 0 0; }
 .saga-moments time { color: rgba(4, 69, 94, .65); display: block; font-size: .68rem; font-weight: 850; letter-spacing: .08em; }
-.saga-moments h3 { font-size: 1.02rem; font-weight: 850; letter-spacing: -.015em; margin: .15rem 0 .2rem; }
+.saga-moments h3 { font-size: 1.45rem; line-height: 1; margin: .2rem 0 .25rem; }
 .saga-moments p { color: rgba(4, 56, 82, .82); font-size: .93rem; line-height: 1.5; margin: 0; }
 
 .saga-now .saga-card { background: linear-gradient(160deg, #fff8e6, #ffffff 60%); border-color: #ffd27a; box-shadow: 0 0 0 4px rgba(255, 196, 64, .35), 0 1rem 2.5rem rgba(185, 82, 15, .2); }
@@ -361,7 +370,7 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 /* ---------- Ending ---------- */
 
 .life-end { margin: 5rem auto 0; max-width: 36rem; padding: 0 0 2rem; text-align: center; }
-.life-end h2 { font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 900; letter-spacing: -.05em; line-height: 1; margin: 0; }
+.life-end h2 { font-size: clamp(2.6rem, 5vw, 4rem); line-height: .9; margin: 0; }
 .life-end .life-description { margin-left: auto; margin-right: auto; }
 .life-end .subscribe-card { margin: 0 auto; text-align: left; }
 .life-comments { color: rgba(4, 56, 82, .7); font-size: .85rem; font-weight: 650; margin: 1.5rem auto 0; max-width: 26rem; }
@@ -404,5 +413,5 @@ html.intro-playing, html.intro-playing body { overflow: hidden; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .scroll-cue, .saga-now .dragon-ball { animation: none; }
+  .scroll-cue, .saga-now .dragon-ball, .life-story .character-bob { animation: none; }
 }
